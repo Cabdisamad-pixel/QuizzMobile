@@ -1,4 +1,4 @@
-import React, { use } from "react";
+// import React, { use } from "react";
 import EditProfileStyle from "./EditProfile.module.css";
 import profileImg from "../../../../Assets/user.jpg"; // ku beddel sawirkaaga
 import Select from "react-select";
@@ -15,10 +15,10 @@ const EditProfile = () => {
   
   const options  = countryList().getData()
 
-  const{input : name, inputHandler: onChangeName, resetHandler: nameReset, } = useInput(()=>{});
-  const{input : email, inputHandler: onChangeEmail, resetHandler: emailReset, } = useInput(()=>{});
-  const{input : password, inputHandler: onChangePassword, resetHandler: PasswordReset, } = useInput(()=>{});
-  const{input : phone, inputHandler: onChangePhone, resetHandler: phoneReset, } = useInput(()=>{});
+  const{input : name, inputHandler: onChangeName } = useInput(()=>{});
+  const{input : email, inputHandler: onChangeEmail } = useInput(()=>{});
+  const{input : password, inputHandler: onChangePassword } = useInput(()=>{});
+  const{input : phone, inputHandler: onChangePhone } = useInput(()=>{});
 
   // console.log(name,email,phone,password);
 
@@ -33,22 +33,22 @@ const EditProfile = () => {
 
     let updatedInfo ={}
 
-    if(name.trim() != 0 ||''){
+    if(name.trim() !== 0 ||''){
       updatedInfo = {...updatedInfo,name:name}
       console.log(updatedInfo);
       
     }
-    if(phone.trim() != 0 ||''){
+    if(phone.trim() !== 0 ||''){
       updatedInfo = {...updatedInfo,phone:phone}
       console.log(updatedInfo);
       
     }
-    if(email.trim() != 0 ||''){
+    if(email.trim() !== 0 ||''){
       updatedInfo = {...updatedInfo,email:email}
       console.log(updatedInfo);
       
     }
-    if(password.trim() != 0 ||''){
+    if(password.trim() !== 0 ||''){
       updatedInfo = {...updatedInfo,password:password}
       console.log(updatedInfo);
       

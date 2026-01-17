@@ -1,6 +1,6 @@
 import { useDispatch, useSelector } from 'react-redux'
 import quizStyle from './Quiz.module.css'
-import { Navigate } from 'react-router-dom'
+// import { Navigate } from 'react-router-dom'
 import { useNavigate } from 'react-router-dom'
 import { quizSliceActions } from '../../store/Questions/questionSlice'
 import User from '../user/User'

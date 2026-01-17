@@ -24,7 +24,7 @@ const Auth = () => {
     const navigate = useNavigate()
 
     // list of userPoints in the store from the redux
-    const listOfUserPoints = useSelector(state => state.userPoints.users)
+    // const listOfUserPoints = useSelector(state => state.userPoints.users)
 
     // console.log();
 
@@ -47,10 +47,10 @@ const Auth = () => {
     const { input: lastName, isValid: lastNameIsValid, invalid: inValidLastName, inputHandler: lastNameHandler, blurHandler: lastNameBlur, resetHandler: resetLastName, } = useInput((input) => input.trim().length >= 5);
 
     // email Custom Hook
-    const { input: email, isValid: emialIsValid, invalid: InValidEmail, inputHandler: emailHandler, blurHandler: emailBlur, resetHandler: resetEmail, } = useInput((input) => input.includes('@'));
+    const { input: email, isValid: emialIsValid,  inputHandler: emailHandler, blurHandler: emailBlur, resetHandler: resetEmail, } = useInput((input) => input.includes('@'));
 
     // password Custom
-    const { input: password, isValid: passwordIsValid, invalid: inValidPassword, inputHandler: passwordHandler, blurHandler: passwordBlur, resetHandler: resetPassword, } = useInput((input) => input.trim().length >= 5);
+    const { input: password, isValid: passwordIsValid,  inputHandler: passwordHandler, blurHandler: passwordBlur, resetHandler: resetPassword, } = useInput((input) => input.trim().length >= 5);
 
 
     const [country,setCountry] = useState('')
@@ -92,8 +92,9 @@ const Auth = () => {
 
                 if (user.email === email && user.password === password) {
                     dispatch(authSliceActions.currentUserHandler(user))
-                    return user.email === email && user.password === password
+                    
                 }
+                return user.email === email && user.password === password
             })
 
             console.log(foundedUser && 'waa sax waa qof horay u jiray ');

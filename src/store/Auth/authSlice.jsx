@@ -1,5 +1,5 @@
-import { configureStore, createSlice, createStore } from "@reduxjs/toolkit"
-import subjectsSlice from "../subjects/subjectsSlice";
+import {createSlice } from "@reduxjs/toolkit"
+// import subjectsSlice from "../subjects/subjectsSlice";
 
 // sending authData/usersData to the fireBase as a backEnd
 
@@ -24,7 +24,7 @@ export const sendingData = (users) => {
                 throw new Error('somthing wrong ');
             }
 
-            const data = await response.json();
+            // const data = await response.json();
 
             // return data
 
@@ -105,7 +105,7 @@ const authSlice = createSlice({
         updatingUserInfo(state, action) {
             const { id, updatedInfo } = action.payload
             const foundedUser = state.users.find((user) => {
-                return user.id === action.payload.id
+                return user.id === id
             })
             if (foundedUser) {
                 Object.assign(foundedUser, updatedInfo);

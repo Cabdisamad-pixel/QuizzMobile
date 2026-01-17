@@ -1,13 +1,13 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { act } from "react";
+// import { act } from "react";
 
 
 
-const fetchingUsersInfo = () => {
-    return (dispatch) => {
+// const fetchingUsersInfo = () => {
+//     return (dispatch) => {
 
-    }
-}
+//     }
+// }
 
 export const sendingUserInfo = (usersInfo) => {
     return async (dispatch) => {
