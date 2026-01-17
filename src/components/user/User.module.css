@@ -1,0 +1,47 @@
+.containerMenue {
+    /* background-color: black; */
+    width: 100%;
+    height: 5rem;
+    position: fixed;
+    bottom: 0;
+    /* top: 70%; badalay top: 100% oo ka dhig bottom: 0 si hoosta ugu dheggan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100; /* si uu had iyo jeer muuqdo */
+}
+
+.menue {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem; /* 40px -> 1.5rem oo mobile friendly */
+    color: #a09e9e;
+    font-size: 1.3rem; /* yareeyey mobile */
+    background-color: antiquewhite;
+    border-radius: 0.6rem;
+    padding: 0.7rem 1rem;
+    width: 100%;        /* Buuxi width mobile */
+    max-width: 26rem;   /* max-width xadid */
+    box-sizing: border-box;
+}
+
+.menue .icon:hover {
+    cursor: pointer;
+    color: #000;
+    transition: 0.5s ease-in-out;
+}
+.LeaderBoard:hover{
+    cursor: pointer;
+    color: #000;
+    transition: 0.5s ease-in-out;
+}
+/* Media Query for tablets and larger */
+@media (min-width: 600px) {
+    .menue {
+        gap: 2.5rem; /* 40px ugu dhow */
+        font-size: 1.9rem;
+        padding: 1rem 1.5rem;
+        width: 25.7rem;
+    }
+}

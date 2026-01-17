@@ -1,0 +1,239 @@
+.container {
+    width: 100%;
+    min-height: 100vh; /* height 100vh oo ka badalan */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+/* === Inner Container === */
+.innerContainer {
+    width: 100%;       /* Mobile full width */
+    max-width: 420px;  /* Limit max width */
+    min-height: 100vh;
+    background-color: #FAF5F2;
+    padding: 0.5rem;
+    box-sizing: border-box;
+}
+
+/* === Profile Image === */
+.profile {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background-image: url('https://i.pinimg.com/736x/80/ac/d5/80acd5ac3a51f818c0ac1f7d0a1455e5.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* === Greeting and Profile Container === */
+.greatingAndProfileUserContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    text-align: start;
+    margin-bottom: 1rem;
+}
+
+.greatingAndProfileUserContainer h1 {
+    color: #f9b36d;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.greatingAndProfileUserContainer h4 {
+    font-size: 1rem;
+    margin-left: 0.8rem;
+    color: #f0c396;
+    margin: 0;
+}
+
+/* === Header === */
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5923b;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.points,
+.ranking {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+}
+
+.icon {
+    font-size: 1.5rem;
+}
+
+.header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.header p {
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+/* === Section Titles === */
+.sectionTitle {
+    font-weight: 600;
+    color: #7a5c48;
+    margin: 1rem 0 0.5rem;
+    font-size: 1rem;
+}
+
+/* === Quiz Card === */
+.quizCard {
+    background-color: #0d8b4d;
+    color: white;
+    border-radius: 15px;
+    padding: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.quizProgress {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5%;
+    height: 100%;
+    background-color: #5cd486;
+    border-radius: 15px 0 0 15px;
+}
+
+.quizContent {
+    margin-left: 10%;
+}
+
+.participants {
+    font-size: 0.7rem;
+    text-align: right;
+    opacity: 0.9;
+    margin-top: 0.3rem;
+}
+
+/* === Subjects Section === */
+.subjects {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Subject Card */
+.subjectCard {
+    display: flex;
+    align-items: center;
+    background-color: #ffe9d5;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    justify-content: space-between;
+    height: 4.5rem;
+    cursor: pointer;
+}
+
+.subjectCard h4 {
+    margin: 0;
+    color: #3c2f2f;
+    font-size: 1rem;
+}
+
+.subjectCard p {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #6d5e5e;
+}
+
+/* Subject Icons */
+.subjectIconA,
+.subjectIconB,
+.subjectIconC {
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.7rem;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.subjectIconA {
+    background-color: #e76f51;
+}
+
+.subjectIconB {
+    background-color: #f4a261;
+}
+
+.subjectIconC {
+    background-color: #2a9d8f;
+}
+
+/* === Responsive Media Query for tablets and larger screens === */
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+    .innerContainer {
+        width: 26rem;
+        min-height: 100vh;
+        padding: 1rem;
+    }
+    .profile {
+        width: 4rem;
+        height: 4rem;
+    }
+    .greatingAndProfileUserContainer h1 {
+        font-size: 1.8rem;
+    }
+    .greatingAndProfileUserContainer h4 {
+        font-size: 1.1rem;
+    }
+    .header {
+        flex-wrap: nowrap;
+        padding: 1.5rem;
+    }
+    .points,
+    .ranking {
+        gap: 1rem;
+        font-size: 1.25rem;
+    }
+    .header h3 {
+        font-size: 1.5rem;
+    }
+    .header p {
+        font-size: 0.85rem;
+    }
+    .participants {
+        font-size: 0.9rem;
+    }
+    .subjectCard {
+        height: 5rem;
+        padding: 1rem 1.5rem;
+    }
+    .subjectIconA,
+    .subjectIconB,
+    .subjectIconC {
+        width: 3rem;
+        height: 3rem;
+        font-size: 1.4rem;
+    }
+}

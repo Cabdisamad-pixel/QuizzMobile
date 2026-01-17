@@ -1,0 +1,459 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    /* background-color: ; */
+    /* overflow: hidden; */
+}
+
+/* container style */
+
+.container{
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.orangeCircle {
+    width: 12.7rem;
+    height: 12.7rem;
+    background-color: #FF7A30;
+    position: absolute;
+    top: -2rem;
+    right: -5rem;
+    border-radius: 50%;
+}
+
+/* === Container === */
+.SignUp {
+    background-color: #07635D;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    /* padding-top: 1rem; */
+    padding-right: 3rem;
+    /* padding-: 3rem; */
+    padding-left: 1rem;
+    padding-bottom:10rem ;
+}
+
+.Login {
+
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.SignUp form {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+    margin-top: 7rem;
+    /* background-color:#FF7A30; */
+}
+
+.Login form {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+/* .SignUp .Login {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+} */
+
+/* === Incorrect message === */
+.incorrect {
+    background-color: rgb(255, 128, 105);
+    border: 1.2px solid rgb(171, 30, 5);
+    border-radius: 0.1rem;
+    width: 100%;
+    /* Responsive */
+    max-width: 400px;
+    /* Max width for larger screens */
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+/* === Names container === */
+.names {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.3rem;
+    flex-wrap: wrap;
+}
+
+/* === Each inline input === */
+.names .inlineInput {
+    width: 100%;
+    height: 2.7rem;
+    overflow: hidden;
+    padding: 0.2rem;
+    margin-bottom: 1rem;
+    outline: none;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+    flex-basis: 100%;
+    /* Full width on mobile */
+    color: #ddd;
+    border-bottom: 1px solid #fff;
+}
+
+.inlineInput input::placeholder {
+    color: #fff;
+    opacity: 1;
+}
+
+.SignUp .inlineInput input {
+    width: 100%;
+    height: 100%;
+    padding: 0.2rem;
+    outline: none;
+    font-size: 0.9rem;
+    background-color: transparent;
+    border: none;
+    color: #ddd;
+    /* border-bottom:1px solid #fff ; */
+}
+.SignUp .CountryAndPhone{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    /* background-color: #FF7A30; */
+}
+.SignUp .CountryAndPhone .inputPhone{
+    flex-basis: 70%;
+    background-color: transparent;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    /* padding: 0.1rem; */
+    /* padding-left: 0.2rem;*/
+    gap: 0.3rem; 
+    border-bottom:1px solid #fff ;
+}
+.SignUp .CountryAndPhone .inputPhone input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    flex-basis: 50%;
+    color: #fff;
+}
+.SignUp .CountryAndPhone .inputPhone input::placeholder{
+    color: #fff;
+}
+
+.SignUp .CountryAndPhone .Select{
+    width: 3rem;
+    flex-basis: 30%;
+}
+
+@media (max-width: 768px) {
+    .SignUp .CountryAndPhone{
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .SignUp .CountryAndPhone .Select{
+        width: 100%;
+    }
+
+    .SignUp .CountryAndPhone .inputPhone{
+        width: 100%;
+    }
+}
+
+/* === Inputs and button container === */
+.SignUp .inputsAndProceedButton {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2.3rem;
+    justify-content: center;
+    align-items: center;
+    color: #ddd;
+    /* border-bottom: 1px solid #ddd; */
+    /* background-color: #FF7A30; */
+}
+
+.Login .inputsAndProceedButton {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2.3rem;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+    border-bottom: 1px solid #000;
+    /* background-color: #FF7A30; */
+}
+
+/* === Single input === */
+.SignUp .AloneInput {
+    width: 100%;
+    max-width: 400px;
+    /* limit width for larger screens */
+    height: 2.7rem;
+    padding: 0.4rem;
+    /* border: 1px solid gray; */
+    outline: none;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+    color: #DDD;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.SignUp .AloneInput input::placeholder {
+    color: #fff;
+}
+
+.Login .AloneInput {
+    width: 100%;
+    max-width: 400px;
+    /* limit width for larger screens */
+    height: 2.7rem;
+    padding: 0.4rem;
+    /* border: 1px solid gray; */
+    outline: none;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+    color: #000;
+    border-bottom: 1px solid #000;
+
+}
+
+.SignUp .AloneInput input {
+    flex-basis: 98%;
+    height: 100%;
+    padding: 0.2rem;
+    outline: none;
+    font-size: 0.9rem;
+    background-color: transparent;
+    border: none;
+    color: #ddd;
+    /* border-bottom:1px solid #fff ; */
+}
+
+.Login .AloneInput input {
+    flex-basis: 98%;
+    height: 100%;
+    padding: 0.2rem;
+    outline: none;
+    font-size: 0.9rem;
+    background-color: transparent;
+    border: none;
+    color: #000;
+    /* border-bottom:1px solid #fff ; */
+}
+
+/* === Button === */
+.SignUp .AloneButton {
+    width: 100%;
+    max-width: 400px;
+    height: 2.9rem;
+    padding: 0.4rem;
+    /* border: 1px solid gray; */
+    outline: none;
+    font-size: 0.9rem;
+    background-color: #FF7A30;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ddd;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.Login .AloneButton {
+    width: 100%;
+    max-width: 400px;
+    height: 2.9rem;
+    padding: 0.4rem;
+    /* border: 1px solid gray; */
+    outline: none;
+    font-size: 0.9rem;
+    background-color: #07635D;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.5rem;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+.AloneButton:disabled {
+    background-color: #a4a4aa;
+}
+
+.AloneButton p {
+    flex-basis: 91%;
+    height: 100%;
+    padding: 0.2rem;
+    outline: none;
+    font-size: 0.9rem;
+    background-color: transparent;
+    border: none;
+    text-align: start;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.AloneButton:hover i {
+    transform: translateX(1.2rem);
+    transition: 1s ease-in-out;
+}
+
+/* ===============================
+   DESKTOP STYLES
+   =============================== */
+@media (min-width: 768px) {
+
+
+    /* Header */
+
+    .headerActions {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1.5rem 2rem;
+    }
+
+    /* Main Containers */
+    .SignUp,
+    .Login {
+        min-height: 100vh;
+    }
+
+    /* Form container (card style) */
+    .SignUp form,
+    .Login form {
+        max-width: 480px;
+        background: #ffffff;
+        padding: 3rem;
+        border-radius: 12px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Signup background stays green */
+    .SignUp form {
+        background: #0b7a73;
+    }
+
+    /* Names inputs become row */
+    .names {
+        flex-wrap: nowrap;
+        gap: 3rem;
+        justify-content: start;
+    }
+
+    .names .inlineInput {
+        flex-basis: 50%;
+
+    }
+
+    /* Inputs container */
+    .inputsAndProceedButton {
+        border-bottom: none;
+    }
+
+    /* Inputs width fixed */
+    .AloneInput,
+    .AloneButton,
+    .incorrect {
+        max-width: 100%;
+    }
+
+    /* Button text alignment */
+    .AloneButton {
+        justify-content: center;
+    }
+
+    .AloneButton p {
+        justify-content: center;
+        flex-basis: auto;
+    }
+}
+
+
+/* === MEDIA QUERY for tablets and above (optional) === */
+@media (min-width: 768px) {
+
+    
+
+    .SignUp,
+    .Login {
+        min-height: 100vh;
+    }
+
+    .names {
+        flex-wrap: nowrap;
+    }
+
+    .names .inlineInput {
+        flex-basis: 50%;
+        height: 2.7rem;
+    }
+
+    .AloneInput,
+    .AloneButton {
+        width: 40%;
+    }
+
+    .incorrect {
+        max-width: none;
+        width: 31.2rem;
+    }
+}
